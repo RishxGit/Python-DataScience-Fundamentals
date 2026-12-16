@@ -283,3 +283,19 @@ print(array["arr_0"])
 print(array["arr_1"])
 print(array["arr_2"])
 '''
+
+
+#-------------- MATRIX MULTI
+
+import numpy as np
+
+A = np.array([[1,2,3],
+            [4,5,6]])
+
+B = np.array([[10,11],
+                [20,21],
+                [30,31]])
+        
+print(np.matmul(A,B))
+print(np.dot(A,B))
+print((A@B))
